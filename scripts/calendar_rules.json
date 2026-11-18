@@ -27,7 +27,7 @@
       {"contains": ["FUKUOKA MUSIC FES"], "label": "福フェス"},
       {"contains": ["COUNTDOWN JAPAN"], "label": "CDJ"},
       {"contains": ["AEON CARD with YOU"], "label": "イオンライブ"},
-      {"contains": ["田村保乃 卒業コンサート"], "label": "保乃卒コン"},
+      {"contains": ["田村保乃 卒業コンサート"], "label": "田村卒コン"},
       {"contains": ["全国アリーナツアー", "全国ツアー", "アリーナツアー"], "venue_label_suffix": "公演"}
     ],
     "lottery_title_rules": [
@@ -40,7 +40,7 @@
       {"contains": ["FUKUOKA MUSIC FES"], "label": "福フェス抽選"},
       {"contains": ["COUNTDOWN JAPAN"], "label": "CDJ抽選"},
       {"contains": ["AEON CARD with YOU"], "label": "イオンライブ抽選"},
-      {"contains": ["田村保乃 卒業コンサート"], "label": "保乃卒コン抽選"},
+      {"contains": ["田村保乃 卒業コンサート"], "label": "田村卒コン抽選"},
       {"contains": ["サクラミーツ"], "label": "サクラミーツ抽選"}
     ],
     "lottery_short_labels": {
@@ -87,7 +87,7 @@
       "福フェス": "live",
       "CDJ": "live",
       "イオンライブ": "live",
-      "保乃卒コン": "live",
+      "田村卒コン": "live",
       "FC": "ticket",
       "LeminoS": "ticket",
       "LeminoP": "ticket",

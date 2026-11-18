@@ -3124,11 +3124,11 @@ DESCRIPTION:一般発売: 16枚目シングル BACKS LIVE!!\n対象: 全席
  ttps://www.fortunemusic.jp/sakurazaka_202610/
 END:VEVENT
 BEGIN:VEVENT
-UID:sakurazaka46-20261129-48b93d33b598-lottery@mistral-yu
+UID:sakurazaka46-20261129-9ac2786f289c-lottery@mistral-yu
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
-SUMMARY:保乃卒コン抽選締切
+SUMMARY:田村卒コン抽選締切
 DESCRIPTION:一般発売: 16枚目シングル BACKS LIVE!!\n対象: 全席
  指定／親子・女性エリア／先着販売\n11/29(日)〜\nhttps://s
  akurazaka46.com/s/s46/page/backslive_16th?ima=0000\n\n抽選: SAKURAZAKA46
@@ -3366,11 +3366,11 @@ DESCRIPTION:LIVE: 16th Single『愛MUST BE』ミニライブ配信\n会場:
  age/ht_graduation_concert
 END:VEVENT
 BEGIN:VEVENT
-UID:sakurazaka46-20261220-48b93d33b598-lottery@mistral-yu
+UID:sakurazaka46-20261220-9ac2786f289c-lottery@mistral-yu
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:保乃卒コン抽選締切
+SUMMARY:田村卒コン抽選締切
 DESCRIPTION:最終販売（先着）: SAKURAZAKA46 Live，AEON CARD with YO
  U！Vol.6\n対象: 対象会員向け／先着販売\n12/17(木)〜12/24(
  木)\nhttps://sakurazaka46.com/s/s46/news/detail/E00695\nhttps://sakurazak
@@ -3521,11 +3521,11 @@ DESCRIPTION:EVENT: 16th Single『愛MUST BE』発売記念オンライン
  m/s/s46/news/detail/R00627
 END:VEVENT
 BEGIN:VEVENT
-UID:sakurazaka46-20270105-48b93d33b598-lottery@mistral-yu
+UID:sakurazaka46-20270105-9ac2786f289c-lottery@mistral-yu
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:保乃卒コン抽選締切
+SUMMARY:田村卒コン抽選締切
 DESCRIPTION:抽選: 田村保乃 卒業コンサート イオンカード
  先行\n対象: 全席指定／親子・女性エリア\n12/28(月)〜1/5(
  火)\nhttps://sakurazaka46.com/s/s46/page/ht_graduation_concert
@@ -3541,31 +3541,31 @@ DESCRIPTION:LIVE: 16th Single『愛MUST BE』ミニライブ配信\n会場:
  /sakurazaka46.com/s/s46/news/detail/R00627
 END:VEVENT
 BEGIN:VEVENT
-UID:sakurazaka46-20270116-a3098eb83fce-lottery@mistral-yu
+UID:sakurazaka46-20270116-fe22ea15f2c6-lottery@mistral-yu
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:保乃卒コン一般発売
+SUMMARY:田村卒コン一般発売
 DESCRIPTION:一般発売: 田村保乃 卒業コンサート\n対象: 全
  席指定／親子・女性エリア／先着販売\n1/16(土)〜\nhttps:/
  /sakurazaka46.com/s/s46/page/ht_graduation_concert
 END:VEVENT
 BEGIN:VEVENT
-UID:sakurazaka46-20270128-cc46b4627b6a-live@mistral-yu
+UID:sakurazaka46-20270128-83cd9b0ca670-live@mistral-yu
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-SUMMARY:保乃卒コン
+SUMMARY:田村卒コン
 DESCRIPTION:LIVE: 田村保乃 卒業コンサート\n会場: 国立代々
  木競技場 第一体育館\n2027/01/28〜29 木金\nhttps://sakurazaka46
  .com/s/s46/page/ht_graduation_concert
 END:VEVENT
 BEGIN:VEVENT
-UID:sakurazaka46-20270129-cc46b4627b6a-live@mistral-yu
+UID:sakurazaka46-20270129-83cd9b0ca670-live@mistral-yu
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
-SUMMARY:保乃卒コン
+SUMMARY:田村卒コン
 DESCRIPTION:LIVE: 田村保乃 卒業コンサート\n会場: 国立代々
  木競技場 第一体育館\n2027/01/28〜29 木金\nhttps://sakurazaka46
  .com/s/s46/page/ht_graduation_concert
